@@ -11,4 +11,4 @@ In order to create a new release, follow those steps:
   `./setup.py sdist upload`
 1. push the tag to github:  
   `git push --tags`
-1. Goto Github and click on "draft new release"
+1. Goto Github and click on "draft new release". Use the markdown from the CHANGELOG.md as the description of the release.
