@@ -6,7 +6,7 @@ In order to create a new release, follow those steps:
 1. Pull the master to your local repo and check it out.
 1. Tag the commit with an **annotated** tag:  
   `git tag -a vX.Y.Z`  
-  Use `v0.3` instead of `v0.3.0`.  
+  Do not use trailing zeros (Use `v0.3` instead of `v0.3.0`).  
   Use the markdown from the CHANGELOG.md as the description of the tag.
 1. upload the files to pypi:  
   `./setup.py sdist upload`
