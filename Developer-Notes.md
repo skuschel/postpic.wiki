@@ -2,7 +2,8 @@
 
 In order to create a new release, follow those steps:
 
-1. Update CHANGELOG.md.
+1. Update CHANGELOG.md and send a pull request to master.
+1. Merge the pull request into master.
 1. Pull the master to your local repo and check it out.
 1. Tag the commit with an **annotated** tag:  
   `git tag -a vX.Y.Z`  
