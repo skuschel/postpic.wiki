@@ -9,8 +9,9 @@ In order to create a new release, follow those steps:
   `git tag -a vX.Y.Z`  
   Do not use trailing zeros (Use `v0.3` instead of `v0.3.0`).  
   Use the markdown from the CHANGELOG.md as the description of the tag.
+1. Build the project to create the sdist and wheel under `dist/`.
 1. upload the files to pypi:  
-  `./setup.py sdist upload`
+  `twine upload --repository pypi dist/*`
 1. push the tag to github:  
   `git push --tags`
 1. Goto Github and click on "draft new release".  
